@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Qwen3.8 Flash Next on one DGX Spark with vLLM: 57 tokens per second on prose, 1.45 times MiaAI Lab's recipe on the same prompts, 82 on code, 85 on JSON and 52 on sampled prose" src="media/header.jpg">
+</p>
+
 # Qwen3.8-Flash-Next NVFP4 on ONE DGX Spark — decode-optimized
 
 [![Follow @iamprestonlogan on X](https://img.shields.io/badge/Follow-%40iamprestonlogan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamprestonlogan)
